@@ -171,6 +171,30 @@ nav a:focus-visible {
     margin-bottom: 10px;
 }
 
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.project-links a {
+    min-height: 40px;
+    padding: 8px 12px;
+    display: inline-flex;
+    align-items: center;
+    background: #173b82;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-links a:hover,
+.project-links a:focus-visible {
+    background: #0e2d69;
+}
+
 .project-card span {
     display: inline-block;
     margin-top: 15px;
@@ -194,6 +218,21 @@ footer {
 .back-top:hover,
 .back-top:focus-visible {
     text-decoration: underline;
+}
+
+.footer-links {
+    justify-content: center;
+    margin: 14px 0;
+}
+
+.footer-links a {
+    background: white;
+    color: #173b82;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+    background: #c9d9ff;
 }
 
 :focus-visible {
